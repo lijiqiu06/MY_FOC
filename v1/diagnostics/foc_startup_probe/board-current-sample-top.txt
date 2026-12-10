@@ -1,0 +1,107 @@
+init: all checks passed
+init: mech zero at elec0 2.0468 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+ true vbus 14.85 V
+[DEBUG-current-sample] raw_uv=2087/2029 adc_irq_cnt=2680 down=1 arr=2999 pwm_ccr_abc=1467/1533/1509
+speed: 2.88 rad/s (27.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=10220 iq_ref_mA=701 iq_mA=1116 iq_limit_mA=3000 uq_cmd_mV=152 uq_applied_mV=152 vbus_mV=14859
+[DEBUG-current-sample] raw_uv=2037/2054 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1539/1461/1476
+speed: 15.34 rad/s (146.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=20220 iq_ref_mA=976 iq_mA=671 iq_limit_mA=3000 uq_cmd_mV=305 uq_applied_mV=305 vbus_mV=14856
+[DEBUG-current-sample] raw_uv=2035/2064 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1560/1440/1551
+speed: 27.80 rad/s (265.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=30220 iq_ref_mA=100 iq_mA=321 iq_limit_mA=3000 uq_cmd_mV=336 uq_applied_mV=336 vbus_mV=14856
+[DEBUG-current-sample] raw_uv=2051/2072 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1527/1437/1563
+speed: 34.51 rad/s (329.6 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=40219 iq_ref_mA=949 iq_mA=799 iq_limit_mA=3000 uq_cmd_mV=429 uq_applied_mV=429 vbus_mV=14857
+[DEBUG-current-sample] raw_uv=2009/2040 adc_irq_cnt=2680 down=1 arr=2999 pwm_ccr_abc=1593/1494/1407
+speed: 43.14 rad/s (412.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=50217 iq_ref_mA=72 iq_mA=339 iq_limit_mA=3000 uq_cmd_mV=475 uq_applied_mV=475 vbus_mV=14852
+[DEBUG-current-sample] raw_uv=2039/2045 adc_irq_cnt=2684 down=1 arr=2999 pwm_ccr_abc=1437/1584/1416
+speed: 58.48 rad/s (558.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=60215 iq_ref_mA=1305 iq_mA=883 iq_limit_mA=3000 uq_cmd_mV=597 uq_applied_mV=597 vbus_mV=14852
+[DEBUG-current-sample] raw_uv=2092/2045 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1428/1416/1584
+speed: 73.82 rad/s (705.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=70226 iq_ref_mA=814 iq_mA=754 iq_limit_mA=3000 uq_cmd_mV=618 uq_applied_mV=618 vbus_mV=14850
+[DEBUG-current-sample] raw_uv=1972/2078 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1620/1500/1380
+speed: 79.58 rad/s (759.9 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=80228 iq_ref_mA=1089 iq_mA=562 iq_limit_mA=3000 uq_cmd_mV=699 uq_applied_mV=699 vbus_mV=14851
+[DEBUG-current-sample] raw_uv=2062/1959 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1362/1638/1449
+speed: 87.24 rad/s (833.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=90230 iq_ref_mA=788 iq_mA=1104 iq_limit_mA=3000 uq_cmd_mV=818 uq_applied_mV=818 vbus_mV=14853
+[DEBUG-current-sample] raw_uv=2028/2026 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1629/1563/1371
+speed: 97.79 rad/s (933.8 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=100233 iq_ref_mA=-662 iq_mA=607 iq_limit_mA=3000 uq_cmd_mV=684 uq_applied_mV=684 vbus_mV=14848
+[DEBUG-current-sample] raw_uv=2089/2110 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1647/1353/1578
+speed: 102.58 rad/s (979.6 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=110235 iq_ref_mA=1338 iq_mA=1867 iq_limit_mA=3000 uq_cmd_mV=817 uq_applied_mV=817 vbus_mV=14848
+[DEBUG-current-sample] raw_uv=2024/2085 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1593/1350/1650
+speed: 121.76 rad/s (1162.7 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=120237 iq_ref_mA=1612 iq_mA=918 iq_limit_mA=3000 uq_cmd_mV=988 uq_applied_mV=988 vbus_mV=14852
+[DEBUG-current-sample] raw_uv=2081/2051 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1341/1398/1659
+speed: 130.39 rad/s (1245.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=130237 iq_ref_mA=1120 iq_mA=927 iq_limit_mA=3000 uq_cmd_mV=1020 uq_applied_mV=1020 vbus_mV=14850
+[DEBUG-current-sample] raw_uv=1965/2072 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1449/1677/1323
+speed: 137.10 rad/s (1309.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=140232 iq_ref_mA=-140 iq_mA=185 iq_limit_mA=3000 uq_cmd_mV=1036 uq_applied_mV=1036 vbus_mV=14848
+[DEBUG-current-sample] raw_uv=2050/2087 adc_irq_cnt=2680 down=1 arr=2999 pwm_ccr_abc=1677/1323/1353
+speed: 146.69 rad/s (1400.7 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=150226 iq_ref_mA=899 iq_mA=688 iq_limit_mA=3000 uq_cmd_mV=1149 uq_applied_mV=1149 vbus_mV=14843
+[DEBUG-current-sample] raw_uv=2113/2019 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1293/1545/1707
+speed: 157.23 rad/s (1501.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=160231 iq_ref_mA=1750 iq_mA=1027 iq_limit_mA=3000 uq_cmd_mV=1294 uq_applied_mV=1294 vbus_mV=14846
+[DEBUG-current-sample] raw_uv=2240/1981 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1278/1407/1722
+speed: 164.90 rad/s (1574.7 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=170215 iq_ref_mA=1062 iq_mA=920 iq_limit_mA=3000 uq_cmd_mV=1329 uq_applied_mV=1329 vbus_mV=14846
+[DEBUG-current-sample] raw_uv=2312/1628 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1257/1593/1743
+speed: 175.45 rad/s (1675.4 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=180210 iq_ref_mA=-6 iq_mA=419 iq_limit_mA=3000 uq_cmd_mV=1321 uq_applied_mV=1321 vbus_mV=14845
+[DEBUG-current-sample] raw_uv=2484/1890 adc_irq_cnt=2680 down=1 arr=2999 pwm_ccr_abc=1464/1251/1749
+speed: 185.04 rad/s (1767.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=190204 iq_ref_mA=266 iq_mA=730 iq_limit_mA=3000 uq_cmd_mV=1398 uq_applied_mV=1398 vbus_mV=14841
+[DEBUG-current-sample] raw_uv=2178/1958 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1260/1335/1740
+speed: 194.62 rad/s (1858.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=2992 iq_mA=1776 iq_limit_mA=3000 uq_cmd_mV=1656 uq_applied_mV=1656 vbus_mV=14837
+[DEBUG-current-sample] raw_uv=2444/2204 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1737/1263/1689
+speed: 197.50 rad/s (1886.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=2225 iq_mA=1653 iq_limit_mA=3000 uq_cmd_mV=1585 uq_applied_mV=1585 vbus_mV=14843
+[DEBUG-current-sample] raw_uv=2054/2719 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1782/1218/1299
+speed: 195.58 rad/s (1867.7 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=691 iq_mA=773 iq_limit_mA=3000 uq_cmd_mV=1510 uq_applied_mV=1510 vbus_mV=14841
+[DEBUG-current-sample] raw_uv=1858/2163 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1770/1575/1230
+speed: 187.91 rad/s (1794.4 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1075 iq_mA=920 iq_limit_mA=3000 uq_cmd_mV=1560 uq_applied_mV=1560 vbus_mV=14836
+[DEBUG-current-sample] raw_uv=1960/1996 adc_irq_cnt=2684 down=1 arr=2999 pwm_ccr_abc=1374/1755/1245
+speed: 192.71 rad/s (1840.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1842 iq_mA=373 iq_limit_mA=3000 uq_cmd_mV=1689 uq_applied_mV=1689 vbus_mV=14838
+[DEBUG-current-sample] raw_uv=2257/1764 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1236/1419/1764
+speed: 197.50 rad/s (1886.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=2800 iq_mA=1654 iq_limit_mA=3000 uq_cmd_mV=1654 uq_applied_mV=1654 vbus_mV=14837
+[DEBUG-current-sample] raw_uv=2639/2110 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1686/1239/1761
+speed: 196.54 rad/s (1876.8 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1075 iq_mA=851 iq_limit_mA=3000 uq_cmd_mV=1552 uq_applied_mV=1552 vbus_mV=14838
+[DEBUG-current-sample] raw_uv=1831/2386 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1767/1395/1233
+speed: 194.62 rad/s (1858.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1075 iq_mA=918 iq_limit_mA=3000 uq_cmd_mV=1447 uq_applied_mV=1447 vbus_mV=14842
+[DEBUG-current-sample] raw_uv=2109/1863 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1236/1764/1617
+speed: 190.79 rad/s (1821.9 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=308 iq_mA=2320 iq_limit_mA=3000 uq_cmd_mV=1327 uq_applied_mV=1327 vbus_mV=14837
+[DEBUG-current-sample] raw_uv=2175/2083 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1542/1236/1764
+speed: 192.71 rad/s (1840.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=883 iq_mA=2295 iq_limit_mA=3000 uq_cmd_mV=1402 uq_applied_mV=1402 vbus_mV=14835
+[DEBUG-current-sample] raw_uv=2292/2305 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1755/1245/1545
+speed: 198.46 rad/s (1895.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=2225 iq_mA=1989 iq_limit_mA=3000 uq_cmd_mV=1554 uq_applied_mV=1554 vbus_mV=14839
+[DEBUG-current-sample] raw_uv=1960/2685 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1752/1266/1248
+speed: 192.71 rad/s (1840.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=883 iq_mA=1046 iq_limit_mA=3000 uq_cmd_mV=1504 uq_applied_mV=1504 vbus_mV=14838
+[DEBUG-current-sample] raw_uv=1892/1892 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1260/1740/1260
+speed: 192.71 rad/s (1840.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=883 iq_mA=1744 iq_limit_mA=3000 uq_cmd_mV=1445 uq_applied_mV=1445 vbus_mV=14835
+[DEBUG-current-sample] raw_uv=2084/1897 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1242/1758/1641
+speed: 191.75 rad/s (1831.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1075 iq_mA=495 iq_limit_mA=3000 uq_cmd_mV=1605 uq_applied_mV=1605 vbus_mV=14836
+[DEBUG-current-sample] raw_uv=2287/1847 adc_irq_cnt=2685 down=1 arr=2999 pwm_ccr_abc=1278/1332/1734
+speed: 199.42 rad/s (1904.3 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200000 iq_ref_mA=1458 iq_mA=805 iq_limit_mA=3000 uq_cmd_mV=1593 uq_applied_mV=1593 vbus_mV=14837
+[DEBUG-current-sample] raw_uv=2639/1999 adc_irq_cnt=2681 down=1 arr=2999 pwm_ccr_abc=1563/1245/1755
+speed: 195.58 rad/s (1867.7 rpm), run=1, fault=0

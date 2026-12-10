@@ -1,0 +1,26 @@
+gate start: CCR=0/0/0
+gate start: CCR=0/0/0
+gate start: CCR=0/0/0
+gate start: CCR=0/0/0
+gate start: CCR=0/0/0
+gate start: CCR=0/0/0
+PASS: each beep starts with all upper switches off and observes 40 low-side samples before PWM excitation
+PASS: recorded overcurrent during low-side preparation shuts down before any upper-side PWM
+PASS: ADC loss during low-side preparation aborts before upper-side PWM
+startup: result=0 fault=0 forced_updates_with_gate=0
+PASS: actual self-test and CCR writer never force an update with the bridge enabled
+sound result=0 fault=0 peak=1.537 A starts=6 time=3874 ms
+PASS: six sound pulses, timing=3874 ms, limited synthetic peak=1.537 A, gate off
+sound result=0 fault=0 peak=2.596 A starts=6 time=3874 ms
+PASS: six sound pulses, timing=3874 ms, limited synthetic peak=2.596 A, gate off
+PASS: neutral does not wind up calibration amplitude, recovery is bounded and restart begins at zero
+PASS: zero calibration rejects absent ADC samples
+PASS: suspicious current zero offset inhibits energizing
+PASS: measured phase peak shuts gate and preserves first fault
+PASS: calibration uses 3 A trip instead of runtime 15 A
+PASS: ADC rail inhibits output before core callback
+PASS: independent tick stops output when ADC callbacks disappear
+PASS: ADC still active but control heartbeat missing stops output
+PASS: actual platform adapter preserves phase mapping and refuses gate enable in both states after fault
+PASS: actual VBUS adapter tolerates fresh BUSY cache, expires stale cache and rejects ADC error
+PASS: overvoltage prevents the first sound pulse

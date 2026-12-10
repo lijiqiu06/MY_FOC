@@ -1,0 +1,16 @@
+.\objects\foc_filter_math.o: FOC_Core\src\L3_Hal\foc_filter_math.c
+.\objects\foc_filter_math.o: .\FOC_Core\include\L3_Hal/foc_filter_math.h
+.\objects\foc_filter_math.o: .\FOC_Core\include\L3_Hal/foc_filter_types.h
+.\objects\foc_filter_math.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\foc_filter_math.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\objects\foc_filter_math.o: .\FOC_Core\include\L3_Hal/foc_math_transforms.h
+.\objects\foc_filter_math.o: .\FOC_Core\include\LS_Config/foc_config.h
+.\objects\foc_filter_math.o: .\FOC_Core\include\LS_Config/foc_symbol_defs.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/foc_cfg_init_values.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_init_values.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/foc_compile_limits.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_compile_limits.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/foc_cfg_filter.h
+.\objects\foc_filter_math.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_filter.h

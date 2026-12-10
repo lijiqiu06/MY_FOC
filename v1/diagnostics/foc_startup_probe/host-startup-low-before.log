@@ -1,0 +1,2 @@
+gate start: CCR=1500/1500/1500
+Assertion failed: plant_duties[0] == 0U && plant_duties[1] == 0U && plant_duties[2] == 0U, file E:\GD32_Proj\F303CCT6\F303CCT6_FOC_as5047p_clone\diagnostics\foc_startup_probe\board_safety.c, line 93

@@ -1,0 +1,232 @@
+scenario=audit-align
+scenario=audit-align align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: energized_alignment_ms=952 live_current_reads=952 peak_ud=0.500
+scenario=audit-zero-failed
+scenario=audit-zero-failed align_voltage=0.500 V speed_target=700.0 rad/s
+init: checks failed [SENSOR,MOTOR]
+
+init: mech zero at elec0 -1.0000 rad, direction 0, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=0 peak_ud=0.0000 max_elec=0.0000 final_angle=1.0000
+audit: no valid current samples, running=0 fault=1 peak_ud=0.000
+scenario=audit-overcurrent
+scenario=audit-overcurrent align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: OVERCURRENT
+
+audit: Ia=20.0 A, Iq_limit=12.0 A, running=0 fault=1
+scenario=audit-sample-failure
+scenario=audit-sample-failure align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: invalid ADC, before_duty=0.4872/0.5346/0.4654 after=0.0000/0.0000/0.0000 writes=2064/2065 fault=1
+scenario=audit-encoder-fast
+scenario=audit-encoder-fast align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: encoder_valid=0 source_valid=1 fault=1 PWM writes=2064/2065
+scenario=audit-adc-stopped
+scenario=audit-adc-stopped align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: CONTROL_TIMEOUT
+
+audit: no PWM/ADC callbacks for 1000 ms, running=0 fault=1 adc_valid=1
+scenario=audit-stall
+scenario=audit-stall align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: STALL
+
+audit: zero_speed_ms=20000 running=0 fault=1 iq_target=0.000 limit=12.000
+scenario=audit-stop
+scenario=audit-stop align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: PWM gate previously started=0 stopped_duty=0.000/0.000/0.000
+scenario=audit-windup
+scenario=audit-windup align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: saturated uq_cmd=7.178 uq_applied=7.178 integral=0.598
+audit: target=0 measured_iq=6.000 after saturation, uq_cmd=5.375
+scenario=audit-vbus-model
+scenario=audit-vbus-model align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: OVERVOLTAGE
+
+audit: measured_vbus=15.320 PWM_normalization_vbus=14.800 fault=1
+scenario=audit-cal-overcurrent
+scenario=audit-cal-overcurrent align_voltage=0.500 V speed_target=700.0 rad/s
+init: zero-lock sampling failed, mech zero left undefined
+
+init: checks failed [MOTOR]
+
+init: mech zero at elec0 -1.0000 rad, direction 0, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+PASS: alignment overcurrent aborts all remaining steps and keeps output disabled
+scenario=audit-vbus-normalization
+scenario=audit-vbus-normalization align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+PASS: PWM normalization follows a changed valid 16 V bus
+scenario=audit-vbus-failed
+scenario=audit-vbus-failed align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: SENSOR_VBUS_INVALID
+
+PASS: failed VBUS measurement immediately invalidates the snapshot and stops output
+scenario=audit-NaN
+scenario=audit-NaN align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+PASS: nonfinite current input cannot reach PWM
+scenario=audit-I2t
+scenario=audit-I2t align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: CURRENT_OVERLOAD
+
+PASS: sustained excessive total current trips below the instantaneous phase threshold
+scenario=audit-Iq12-normal
+scenario=audit-Iq12-normal align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+PASS: 12 A current vector is allowed and Iq command ceiling stays 12 A
+scenario=audit-stall-negative
+scenario=audit-stall-negative align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: STALL
+
+PASS: negative-direction sustained stall also stops output
+scenario=audit-hot-gain
+scenario=audit-hot-gain align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+config.pid_current_ki=20.000
+
+PASS: live Ki command updates both axes without doubling stored integral voltage
+scenario=audit-fault-recovery
+scenario=audit-fault-recovery align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+recovery: unsafe sensors/parameters, fault retained
+
+recovery: system fault cleared, control basis rebuilt
+
+PASS: first fault survives bad UART frames, unsafe clear is refused, healthy explicit clear restarts
+scenario=audit-fault-preemption
+scenario=audit-fault-preemption align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+PASS: fast fault during slow publication cannot republish a drive reference or restore running state
+scenario=audit-windup-negative
+scenario=audit-windup-negative align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+PASS: negative current-loop vector saturation tracks applied voltage and unwinds after target drops

@@ -1,0 +1,2 @@
+sampling: trigger_phase=2970 ARR=2999 max_CCR=2760 edges/period=1 dead_ticks=60
+PASS: one ADC rising edge per PWM period, valid acquisition window, no CH3 pin output

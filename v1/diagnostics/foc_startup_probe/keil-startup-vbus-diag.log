@@ -1,0 +1,7 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Keil\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+compiling motor_selftest.c...
+linking...
+Program Size: Code=52268 RO-data=17100 RW-data=360 ZI-data=8952  
+".\Objects\Project.axf" - 0 Error(s), 0 Warning(s).
+Build Time Elapsed:  00:00:01

@@ -1,0 +1,36 @@
+#ifndef FOC_PROTOCOL_PARSER_H
+
+#define FOC_PROTOCOL_PARSER_H
+
+
+#include <stdint.h>
+
+#include "L2_Core/Protocol/foc_protocol_types.h"
+#include "L3_Hal/foc_codec.h"
+
+protocol_core_frame_parse_result_t ProtocolCore_ParseFrame(const uint8_t *frame,
+                                                           uint16_t len,
+                                                           protocol_command_t *out_cmd);
+
+/* P 命令组文本辅助函数 */
+const char *ProtocolText_GetParamName(char subcommand);
+const char *ProtocolText_GetStateName(char subcommand);
+uint8_t ProtocolText_IsIntegerParam(char subcommand);
+void ProtocolText_FormatParamLine(char *out,
+                                  uint16_t out_len,
+                                  char subcommand,
+                                  float value);
+void ProtocolText_FormatStateLine(char *out,
+                                  uint16_t out_len,
+                                  char subcommand,
+                                  uint8_t value);
+
+/* C 命令组文本辅助函数 */
+const char *ProtocolText_GetConfigName(char subcommand);
+uint8_t ProtocolText_IsIntegerConfigParam(char subcommand);
+void ProtocolText_FormatConfigLine(char *out,
+                                   uint16_t out_len,
+                                   char subcommand,
+                                   float value);
+
+#endif /* PROTOCOL_CORE_H */

@@ -1,0 +1,15 @@
+.\objects\foc_svpwm.o: FOC_Core\src\L3_Hal\foc_svpwm.c
+.\objects\foc_svpwm.o: .\FOC_Core\include\L3_Hal/foc_svpwm.h
+.\objects\foc_svpwm.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\foc_svpwm.o: .\FOC_Core\include\LS_Config/foc_config.h
+.\objects\foc_svpwm.o: .\FOC_Core\include\LS_Config/foc_symbol_defs.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/foc_cfg_init_values.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_init_values.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/foc_compile_limits.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_compile_limits.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/foc_cfg_filter.h
+.\objects\foc_svpwm.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_filter.h
+.\objects\foc_svpwm.o: .\FOC_Core\include\L3_Hal/foc_math_lut.h
+.\objects\foc_svpwm.o: .\FOC_Core\include\L3_Hal/foc_platform_api.h

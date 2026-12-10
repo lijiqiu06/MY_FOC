@@ -1,0 +1,2 @@
+PWM reconstruction: 1V gain_error=0.000702V applied_error=0.005040V duty=0.0797..0.9203
+PASS: actual PWM phase voltage matches applied dq voltage across all six sectors and duty limits

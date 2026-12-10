@@ -1,0 +1,119 @@
+scenario=audit-align
+scenario=audit-align align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: energized_alignment_ms=952 live_current_reads=952 peak_ud=0.500
+safety_check_exit=0
+scenario=audit-zero-failed
+scenario=audit-zero-failed align_voltage=0.500 V speed_target=700.0 rad/s
+init: checks failed [SENSOR,MOTOR]
+
+init: mech zero at elec0 -1.0000 rad, direction 0, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=0 peak_ud=0.0000 max_elec=0.0000 final_angle=1.0000
+audit: no valid current samples, running=0 fault=1 peak_ud=0.000
+safety_check_exit=0
+scenario=audit-overcurrent
+scenario=audit-overcurrent align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: unknown fault
+
+audit: Ia=20.0 A, Iq_limit=12.0 A, running=0 fault=1
+safety_check_exit=0
+scenario=audit-sample-failure
+scenario=audit-sample-failure align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: invalid ADC, before_duty=0.4872/0.5346/0.4654 after=0.0000/0.0000/0.0000 writes=2064/2065 fault=1
+safety_check_exit=0
+scenario=audit-encoder-fast
+scenario=audit-encoder-fast align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: encoder_valid=0 source_valid=1 fault=1 PWM writes=2064/2065
+safety_check_exit=0
+scenario=audit-adc-stopped
+scenario=audit-adc-stopped align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: unknown fault
+
+audit: no PWM/ADC callbacks for 1000 ms, running=0 fault=1 adc_valid=1
+safety_check_exit=0
+scenario=audit-stall
+scenario=audit-stall align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: unknown fault
+
+audit: zero_speed_ms=20000 running=0 fault=1 iq_target=0.000 limit=12.000
+safety_check_exit=0
+scenario=audit-stop
+scenario=audit-stop align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: PWM gate previously started=0 stopped_duty=0.000/0.000/0.000
+safety_check_exit=0
+scenario=audit-windup
+scenario=audit-windup align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+audit: saturated uq_cmd=7.178 uq_applied=7.178 integral=0.598
+audit: target=0 measured_iq=6.000 after saturation, uq_cmd=5.375
+safety_check_exit=0
+scenario=audit-vbus-model
+scenario=audit-vbus-model align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+fault: unknown fault
+
+audit: measured_vbus=15.320 PWM_normalization_vbus=14.800 fault=1
+safety_check_exit=0

@@ -1,0 +1,17 @@
+.\objects\foc_codec.o: FOC_Core\src\L3_Hal\foc_codec.c
+.\objects\foc_codec.o: .\FOC_Core\include\L3_Hal/foc_codec.h
+.\objects\foc_codec.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\foc_codec.o: .\FOC_Core\include\LS_Config/foc_config.h
+.\objects\foc_codec.o: .\FOC_Core\include\LS_Config/foc_symbol_defs.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/foc_cfg_init_values.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_init_values.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/foc_compile_limits.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_compile_limits.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/foc_cfg_filter.h
+.\objects\foc_codec.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_filter.h
+.\objects\foc_codec.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\foc_codec.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\foc_codec.o: .\FOC_Core\include\L3_Hal/foc_math_transforms.h
+.\objects\foc_codec.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\math.h

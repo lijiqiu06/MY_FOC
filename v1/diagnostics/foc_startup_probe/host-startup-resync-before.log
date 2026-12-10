@@ -1,0 +1,3 @@
+startup: result=1 fault=8 forced_updates_with_gate=1
+replayed: raw_uv=1023/1837 shadow_ch=500/500/500 scale=0 mode=1 gate=1
+Assertion failed: result == MOTOR_SELFTEST_OK && updates_with_gate == 0U, file E:\GD32_Proj\F303CCT6\F303CCT6_FOC_as5047p_clone\diagnostics\foc_startup_probe\board_safety.c, line 181

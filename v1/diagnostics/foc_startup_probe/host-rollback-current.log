@@ -1,0 +1,3 @@
+PASS: current reference mode 0 consumes the published target without overwriting the outer loop
+PASS: current reference mode 1 consumes the published target without overwriting the outer loop
+PASS: current reference mode 2 consumes the published target without overwriting the outer loop

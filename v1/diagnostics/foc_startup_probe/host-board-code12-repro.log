@@ -1,0 +1,14 @@
+PASS: temporary startup bypass traverses six beeps and full alignment duty; runtime peak trip resumes
+PASS: ADC loss during low-side preparation aborts before upper-side PWM
+PASS: zero calibration rejects absent ADC samples
+PASS: suspicious current zero offset inhibits energizing
+PASS: measured phase peak shuts gate and preserves first fault
+PASS: ADC rail inhibits output before core callback
+PASS: independent tick stops output when ADC callbacks disappear
+PASS: ADC still active but control heartbeat missing stops output
+PASS: actual platform adapter preserves phase mapping and refuses gate enable in both states after fault
+PASS: actual VBUS adapter tolerates fresh BUSY cache, expires stale cache and rejects ADC error
+PASS: overvoltage prevents the first sound pulse
+REPRO: code=12 cause=startup-vbus-rail time_ms=203
+REPRO: code=12 cause=startup-vbus-timeout time_ms=213
+REPRO: code=12 cause=startup-vbus-error time_ms=203

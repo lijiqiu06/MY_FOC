@@ -1,0 +1,16 @@
+.\objects\foc_task_scheduler.o: FOC_Core\src\L2_Core\Runtime\foc_task_scheduler.c
+.\objects\foc_task_scheduler.o: .\FOC_Core\include\L2_Core/Runtime/foc_task_scheduler.h
+.\objects\foc_task_scheduler.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\foc_task_scheduler.o: D:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\foc_task_scheduler.o: .\FOC_Core\include\L2_Core/Runtime/foc_runtime_types.h
+.\objects\foc_task_scheduler.o: .\FOC_Core\include\LS_Config/foc_config.h
+.\objects\foc_task_scheduler.o: .\FOC_Core\include\LS_Config/foc_symbol_defs.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_feature_switches.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/foc_cfg_init_values.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_init_values.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/foc_compile_limits.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_compile_limits.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/foc_cfg_filter.h
+.\objects\foc_task_scheduler.o: .\APP\FOC_Config\LS_Config/../../../FOC_Core/include/LS_Config/foc_cfg_filter.h
+.\objects\foc_task_scheduler.o: .\FOC_Core\include\L3_Hal/foc_platform_api.h

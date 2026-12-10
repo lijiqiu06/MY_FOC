@@ -1,0 +1,4 @@
+omega_e=1900 target_Iq=3.00 mean_Id=0.000 mean_Iq=3.000 Ud=-0.228 Uq=0.695
+omega_e=700 target_Iq=1.00 mean_Id=0.000 mean_Iq=1.000 Ud=-0.028 Uq=0.255
+omega_e=-1900 target_Iq=-3.00 mean_Id=0.000 mean_Iq=-3.000 Ud=-0.228 Uq=-0.695
+PASS: independent Id=0 regulation and Iq tracking under rotating-frame coupling

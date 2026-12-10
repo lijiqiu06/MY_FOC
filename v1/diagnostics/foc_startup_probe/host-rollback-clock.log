@@ -1,0 +1,2 @@
+first tick: cycle=120000804 sample=120000396 encoder_valid=1
+PASS: first scheduler tick preserves the encoder timebase

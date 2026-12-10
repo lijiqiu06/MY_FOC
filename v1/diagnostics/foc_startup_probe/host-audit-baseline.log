@@ -1,0 +1,128 @@
+E:\GD32_Proj\F303CCT6\F303CCT6_FOC_as5047p_clone\FOC_Core\src\L2_Core\Protocol\foc_protocol_parser.c: In function 'ProtocolText_IsIntegerConfigParam':
+E:\GD32_Proj\F303CCT6\F303CCT6_FOC_as5047p_clone\FOC_Core\src\L2_Core\Protocol\foc_protocol_parser.c:198:16: warning: statement will never be executed [-Wswitch-unreachable]
+  198 |         return 1U;
+      |                ^~
+scenario=stationary align_voltage=0.500 V speed_target=700.0 rad/s
+init: direction/pole-pairs estimation failed, values left undefined
+
+init: checks failed [MOTOR]
+
+init: mech zero at elec0 0.9998 rad, direction 0, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=0 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0000
+fault: initialization failed
+
+running=0 fault=1 fault_code=6 direction=0 fail_mask=0x0040 iq_target=0.0000 uq=0.0000 duty=0.00000,0.00000,0.00000 writes=2033
+PASS: real startup/control/fault path matches scenario
+scenario=following align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+running=1 fault=0 fault_code=0 direction=1 fail_mask=0x0000 iq_target=1.0118 uq=0.6035 duty=0.48719,0.53455,0.46545 writes=2064
+PASS: real startup/control/fault path matches scenario
+scenario=encoder-fault align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+running=1 fault=0 fault_code=0 direction=1 fail_mask=0x0000 iq_target=1.0118 uq=0.6035 duty=0.48719,0.53455,0.46545 writes=2064
+fault: encoder feedback invalid
+
+encoder invalid -> fault latched, voltage output zero
+PASS: real startup/control/fault path matches scenario
+scenario=preemption align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+preemption: computed_iq=0.010000 published_iq=0.010000
+PASS: PWM preemption preserves the newly computed speed-loop target
+scenario=speed-report align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+speed: 123.45 rad/s (1178.9 rpm), run=1, fault=0
+
+[DEBUG-speed-limit] ref_mrad_s=0 iq_ref_mA=0 iq_mA=0 id_mA=0 iq_limit_mA=12000 uq_cmd_mV=0 uq_applied_mV=0 dq_limit_mV=7177 ud_cmd_mV=0 ud_applied_mV=0 vbus_mV=14800 current_cycles=0
+
+speed: -0.25 rad/s (-2.4 rpm), run=1, fault=0
+
+[DEBUG-speed-limit] ref_mrad_s=0 iq_ref_mA=0 iq_mA=0 id_mA=0 iq_limit_mA=12000 uq_cmd_mV=0 uq_applied_mV=0 dq_limit_mV=7177 ud_cmd_mV=0 ud_applied_mV=0 vbus_mV=14800 current_cycles=0
+
+FAULT ENC
+
+fault: encoder feedback invalid
+
+speed: unavailable, run=0, fault=2
+
+speed: unavailable, run=0, fault=2
+
+PASS: measured speed units/sign, one-second pacing, fault freshness and counter wrap
+scenario=drive-report align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+speed: 0.00 rad/s (0.0 rpm), run=1, fault=0
+
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=2500 id_mA=-1250 iq_limit_mA=12000 uq_cmd_mV=12000 uq_applied_mV=7180 dq_limit_mV=7177 ud_cmd_mV=0 ud_applied_mV=0 vbus_mV=14800 current_cycles=0
+
+speed: 0.00 rad/s (0.0 rpm), run=1, fault=0
+
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=0 id_mA=0 iq_limit_mA=12000 uq_cmd_mV=301 uq_applied_mV=301 dq_limit_mV=7177 ud_cmd_mV=0 ud_applied_mV=0 vbus_mV=14800 current_cycles=0
+
+fault: encoder feedback invalid
+
+speed: unavailable, run=1, fault=2
+
+PASS: saturation/Id telemetry, PWM preemption consistency, pacing and fault freshness
+PASS: speed-loop positive/negative saturation hold, unwind, recovery, boundaries and Ki=0
+scenario=load-response align_voltage=0.500 V speed_target=700.0 rad/s
+init: all checks passed
+
+init: mech zero at elec0 0.9998 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+
+ true vbus 14.80 V
+
+platform: started=0 moves=952 peak_ud=0.5000 max_elec=6.0737 final_angle=1.0299
+load-response: ref=200.0 feedback=200.0 published_iq=0.000 A fault=0
+load-response: ref=200.0 feedback=199.0 published_iq=0.200 A fault=0
+load-response: ref=200.0 feedback=190.0 published_iq=2.000 A fault=0
+load-response: ref=200.0 feedback=185.0 published_iq=3.000 A fault=0
+load-response: ref=200.0 feedback=0.0 published_iq=12.000 A fault=0
+load-response: ref=700.0 feedback=700.0 published_iq=0.000 A fault=0
+load-response: ref=700.0 feedback=699.0 published_iq=0.200 A fault=0
+load-response: ref=700.0 feedback=690.0 published_iq=2.000 A fault=0
+load-response: ref=700.0 feedback=685.0 published_iq=3.000 A fault=0
+load-response: ref=700.0 feedback=0.0 published_iq=12.000 A fault=0
+load-response: ref=-200.0 feedback=-200.0 published_iq=0.000 A fault=0
+load-response: ref=-200.0 feedback=-199.0 published_iq=-0.200 A fault=0
+load-response: ref=-200.0 feedback=-190.0 published_iq=-2.000 A fault=0
+load-response: ref=-200.0 feedback=-185.0 published_iq=-3.000 A fault=0
+load-response: ref=-200.0 feedback=0.0 published_iq=-12.000 A fault=0
+load-response: ref=-700.0 feedback=-700.0 published_iq=0.000 A fault=0
+load-response: ref=-700.0 feedback=-699.0 published_iq=-0.200 A fault=0
+load-response: ref=-700.0 feedback=-690.0 published_iq=-2.000 A fault=0
+load-response: ref=-700.0 feedback=-685.0 published_iq=-3.000 A fault=0
+load-response: ref=-700.0 feedback=0.0 published_iq=-12.000 A fault=0
+PASS: real speed executor increases and publishes torque demand on speed drop, including zero speed
+LIMIT: scripted feedback has no physical load/current/voltage dynamics; board stop cause is pending

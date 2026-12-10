@@ -1,0 +1,49 @@
+init: all checks passed
+init: mech zero at elec0 4.7354 rad, direction 1, poles 7, vbus 14.80 V, max phase 12.00 V, duty max 0.92
+ true vbus 14.85 V
+speed: 48.90 rad/s (466.9 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=50349 iq_ref_mA=674 iq_mA=602 id_mA=91 iq_limit_mA=3000 uq_cmd_mV=505 uq_applied_mV=505 dq_limit_mV=7177 ud_cmd_mV=-12 ud_applied_mV=-12 vbus_mV=14855 current_cycles=4087
+speed: 93.00 rad/s (888.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=100351 iq_ref_mA=-446 iq_mA=181 id_mA=137 iq_limit_mA=3000 uq_cmd_mV=762 uq_applied_mV=762 dq_limit_mV=7177 ud_cmd_mV=-62 ud_applied_mV=-62 vbus_mV=14855 current_cycles=4410
+speed: 142.85 rad/s (1364.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=150404 iq_ref_mA=-215 iq_mA=543 id_mA=346 iq_limit_mA=3000 uq_cmd_mV=1068 uq_applied_mV=1068 dq_limit_mV=7177 ud_cmd_mV=-167 ud_applied_mV=-167 vbus_mV=14851 current_cycles=4087
+speed: 203.25 rad/s (1940.9 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=200407 iq_ref_mA=773 iq_mA=846 id_mA=1127 iq_limit_mA=3000 uq_cmd_mV=1469 uq_applied_mV=1469 dq_limit_mV=7177 ud_cmd_mV=-351 ud_applied_mV=-351 vbus_mV=14849 current_cycles=4408
+speed: 240.64 rad/s (2298.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=250410 iq_ref_mA=2336 iq_mA=437 id_mA=-481 iq_limit_mA=3000 uq_cmd_mV=1957 uq_applied_mV=1957 dq_limit_mV=7177 ud_cmd_mV=-350 ud_applied_mV=-350 vbus_mV=14844 current_cycles=4082
+speed: 308.71 rad/s (2948.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=300400 iq_ref_mA=-2237 iq_mA=-2039 id_mA=-343 iq_limit_mA=3000 uq_cmd_mV=2083 uq_applied_mV=2083 dq_limit_mV=7177 ud_cmd_mV=-624 ud_applied_mV=-624 vbus_mV=14835 current_cycles=4089
+speed: 339.39 rad/s (3241.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=350387 iq_ref_mA=2774 iq_mA=1625 id_mA=-1021 iq_limit_mA=3000 uq_cmd_mV=2505 uq_applied_mV=2505 dq_limit_mV=7177 ud_cmd_mV=-757 ud_applied_mV=-757 vbus_mV=14842 current_cycles=4437
+speed: 388.29 rad/s (3707.9 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=400375 iq_ref_mA=3000 iq_mA=1896 id_mA=500 iq_limit_mA=3000 uq_cmd_mV=2768 uq_applied_mV=2768 dq_limit_mV=7177 ud_cmd_mV=-1190 ud_applied_mV=-1190 vbus_mV=14838 current_cycles=4046
+speed: 458.28 rad/s (4376.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=450363 iq_ref_mA=718 iq_mA=-1231 id_mA=-2201 iq_limit_mA=3000 uq_cmd_mV=3086 uq_applied_mV=3086 dq_limit_mV=7177 ud_cmd_mV=-1272 ud_applied_mV=-1272 vbus_mV=14826 current_cycles=4075
+speed: 492.79 rad/s (4705.8 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=4129 id_mA=2909 iq_limit_mA=3000 uq_cmd_mV=3008 uq_applied_mV=3008 dq_limit_mV=7177 ud_cmd_mV=-2163 ud_applied_mV=-2163 vbus_mV=14830 current_cycles=4110
+speed: 475.53 rad/s (4541.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=-92 iq_mA=504 id_mA=2210 iq_limit_mA=3000 uq_cmd_mV=3047 uq_applied_mV=3047 dq_limit_mV=7177 ud_cmd_mV=-2118 ud_applied_mV=-2118 vbus_mV=14829 current_cycles=4422
+speed: 478.41 rad/s (4568.5 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=-2201 iq_mA=-1351 id_mA=-4451 iq_limit_mA=3000 uq_cmd_mV=3013 uq_applied_mV=3013 dq_limit_mV=7177 ud_cmd_mV=-1432 ud_applied_mV=-1432 vbus_mV=14821 current_cycles=4408
+speed: 513.88 rad/s (4907.2 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=1058 iq_mA=703 id_mA=-1520 iq_limit_mA=3000 uq_cmd_mV=3142 uq_applied_mV=3142 dq_limit_mV=7177 ud_cmd_mV=-1701 ud_applied_mV=-1701 vbus_mV=14825 current_cycles=4095
+speed: 510.05 rad/s (4870.6 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=1888 id_mA=1112 iq_limit_mA=3000 uq_cmd_mV=3227 uq_applied_mV=3227 dq_limit_mV=7177 ud_cmd_mV=-1948 ud_applied_mV=-1948 vbus_mV=14829 current_cycles=4065
+speed: 494.71 rad/s (4724.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=2026 id_mA=3373 iq_limit_mA=3000 uq_cmd_mV=3217 uq_applied_mV=3217 dq_limit_mV=7177 ud_cmd_mV=-2222 ud_applied_mV=-2222 vbus_mV=14830 current_cycles=4466
+speed: 473.62 rad/s (4522.7 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=-2201 iq_mA=-778 id_mA=-728 iq_limit_mA=3000 uq_cmd_mV=2952 uq_applied_mV=2952 dq_limit_mV=7177 ud_cmd_mV=-1826 ud_applied_mV=-1826 vbus_mV=14825 current_cycles=4055
+speed: 493.75 rad/s (4715.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=-1817 iq_mA=-1078 id_mA=-3960 iq_limit_mA=3000 uq_cmd_mV=3027 uq_applied_mV=3027 dq_limit_mV=7177 ud_cmd_mV=-1480 ud_applied_mV=-1480 vbus_mV=14824 current_cycles=4411
+speed: 512.92 rad/s (4898.1 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=2592 iq_mA=1284 id_mA=-1005 iq_limit_mA=3000 uq_cmd_mV=3238 uq_applied_mV=3238 dq_limit_mV=7177 ud_cmd_mV=-1744 ud_applied_mV=-1744 vbus_mV=14830 current_cycles=4109
+speed: 495.67 rad/s (4733.3 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=674 iq_mA=1386 id_mA=2237 iq_limit_mA=3000 uq_cmd_mV=3046 uq_applied_mV=3046 dq_limit_mV=7177 ud_cmd_mV=-2114 ud_applied_mV=-2114 vbus_mV=14827 current_cycles=4053
+speed: 477.45 rad/s (4559.3 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=291 iq_mA=660 id_mA=2146 iq_limit_mA=3000 uq_cmd_mV=3071 uq_applied_mV=3071 dq_limit_mV=7177 ud_cmd_mV=-2109 ud_applied_mV=-2109 vbus_mV=14829 current_cycles=4423
+speed: 483.20 rad/s (4614.3 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=-475 iq_mA=-1828 id_mA=-2684 iq_limit_mA=3000 uq_cmd_mV=3230 uq_applied_mV=3230 dq_limit_mV=7177 ud_cmd_mV=-1614 ud_applied_mV=-1614 vbus_mV=14822 current_cycles=4083
+speed: 506.21 rad/s (4834.0 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=3000 iq_mA=1603 id_mA=-476 iq_limit_mA=3000 uq_cmd_mV=3239 uq_applied_mV=3239 dq_limit_mV=7177 ud_cmd_mV=-1785 ud_applied_mV=-1785 vbus_mV=14831 current_cycles=4070
+speed: 510.05 rad/s (4870.6 rpm), run=1, fault=0
+[DEBUG-speed-limit] ref_mrad_s=500000 iq_ref_mA=2784 iq_mA=1776 id_mA=-1365 iq_limit_mA=3000 uq_cmd_mV=3205 uq_applied_mV=3205 dq_limit_mV=7177 ud_cmd_mV=-1712 ud_applied_mV=-1712 vbus_mV=14828 current_cycles=4458
